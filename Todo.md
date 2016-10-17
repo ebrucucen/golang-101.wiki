@@ -1,0 +1,1 @@
+1. http://rosettacode.org/wiki/Reports:Tasks_not_implemented_in_Go
