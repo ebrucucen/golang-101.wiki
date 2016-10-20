@@ -14,4 +14,6 @@ Menu/Preferences/Workspace Settings:
 
 ---
 20 Oct 2016: Missing tools: go-symbols, guru, gorename, gotests
+
+
 ---
