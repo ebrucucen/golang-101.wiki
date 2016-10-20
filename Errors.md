@@ -11,3 +11,7 @@ Menu/Preferences/Workspace Settings:
     // Specifies the GOPATH to use when no environment variable is set.
     "go.gopath": "/Users/xyz/work"
 }
+
+---
+20 Oct 2016: Missing tools: go-symbols, guru, gorename, gotests
+---
